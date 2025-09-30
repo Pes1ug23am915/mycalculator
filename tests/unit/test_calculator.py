@@ -58,7 +58,7 @@ class TestmultiplyDivide:
     
     def test_multiply_neagtive_numbers(self):
         assert multiply(-2,3) == -6
-        assert multiply(-4 -5) == 20
+        assert multiply(-4, -5) == 20
 
     def test_divide_positive_numbers(self):
         assert divide(10, 2) == 5
