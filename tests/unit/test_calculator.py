@@ -3,7 +3,7 @@ Unit Tests for Calculator
 Students start with 2 passing tests, then add more
 """
 import pytest
-from src.calculator import add, divide, subtract, multiply
+from src.calculator import add, divide, subtract, multiply, power, sqrt
 
 class TestBasicOperations:
     """Test basic arithmetic operations"""
@@ -68,5 +68,14 @@ class TestmultiplyDivide:
         assert divide(-10, 2) == -5
         assert divide(-12, -3) == 4
     
+class TestPowerSqrt:
+    
+    def test_power_positive_numbers(self):
+        assert power(2, 2) == 4
+        assert power(4, 1) == 4
+    
+    def test_sqrt_positive_numbers(self):
+        assert sqrt(4) == 2
+        assert sqrt(9) == 3
 
 # TODO: Students will add TestMultiplyDivide class

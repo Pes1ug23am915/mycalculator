@@ -2,7 +2,7 @@
 Calculator Module - Basic arithmetic operations
 Students will extend this with more functions
 """
-
+import math
 def add(a, b):
     """Add two numbers together"""
     return a + b
@@ -36,6 +36,12 @@ def divide(a, b):
     return result
     """
     return a / b
+
+def power(a,b):
+    return a**b
+
+def sqrt(a):
+    return math.sqrt(a)
 
 # TODO: Students will add multiply, divide, power, sqrt functions
 
